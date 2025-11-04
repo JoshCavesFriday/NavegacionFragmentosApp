@@ -1,0 +1,19 @@
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    app:startDestination="@id/textoFragment">
+
+    <fragment
+        android:id="@+id/textoFragment"
+        android:name="com.example.navegacionfragmentosapp.TextoFragment"
+        android:label="Inicio" />
+
+    <fragment
+        android:id="@+id/imagenFragment"
+        android:name="com.example.navegacionfragmentosapp.ImagenFragment"
+        android:label="Galería" />
+
+    <fragment
+        android:id="@+id/listaFragment"
+        android:name="com.example.navegacionfragmentosapp.ListaFragment"
+        android:label="Lista" />
+</navigation>
